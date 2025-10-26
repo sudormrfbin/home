@@ -1,0 +1,67 @@
+[user]
+	name = Gokul Soumya
+	email = gokulps15@gmail.com
+
+[color]
+	ui = auto
+[init]
+	defaultBranch = master
+[alias]
+	s = stash
+	sl = stash list
+	sp = stash push
+	so = stash pop
+	ll = log --pretty=format:'%C(yellow)%h %Cred%ad %Cblue%an%Cgreen%d %Creset%s' --date=relative
+[commit]
+	verbose = true
+	gpgSign = false
+[rerere]
+	enabled = true
+[safe]
+	directory = /opt/flutter
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[push]
+	default = simple
+	autoSetupRemote = true
+	recurseSubmodules = check
+[pull]
+	rebase = false
+[gui]
+	pruneduringfetch = true
+[smartgit "submodule"]
+	fetchalways = false
+	update = true
+	initializenew = true
+[rebase]
+	updateRefs = true
+
+[core]
+    editor = hx
+    pager = delta
+
+[alias]
+	unstage = reset --
+	; fixup = commit --amend --no-edit
+	stash-all = stash push --no-keep-index --include-untracked --all
+	stash-temp = stash push --no-keep-index --include-untracked --all -m temp
+
+[interactive]
+	singleKey = true
+    diffFilter = delta
+
+[include]
+	path = "/home/gokul/.config/git/catppuccin.gitconfig"
+
+[delta]
+	hyperlinks = true
+	features = catppuccin-mocha
+
+[diff]
+	colorMoved = default
+
+[pager]
+	blame = delta
