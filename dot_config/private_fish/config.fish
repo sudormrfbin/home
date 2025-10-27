@@ -67,19 +67,16 @@ abbr -a nnn 'nnn -P p' # run preview plugin on startup
 abbr -a - 'cd -'
 
 abbr -a g git
-abbr -a m man
-abbr -a v hx
-abbr -a py python3
-abbr -a h 'hledger iadd'
+abbr -a lg lazygit
 abbr -a l ls
-abbr -a a make
+abbr -a h chezmoi
 
 abbr -a x 'chmod +x'
 abbr -a vv sudoedit
 abbr -a imd 'systemctl poweroff'
-abbr -a ins 'paru -S'
-abbr -a upd 'paru -Sy'
-abbr -a upg 'paru -Syu'
+abbr -a ins 'brew install'
+abbr -a upd 'brew update'
+abbr -a upg 'brew upgrade'
 
 abbr -a rl 'exec fish'
 
@@ -97,7 +94,7 @@ abbr -a ga 'git add'
 abbr -a gl 'git log'
 abbr -a gb 'git branch --sort=-committerdate'
 abbr -a gs 'git status'
-abbr -a gc 'git commit -m'
+abbr -a gc --set-cursor 'git commit -m "%"'
 abbr -a gd 'git diff'
 abbr -a g1 'git clone --depth=1'
 abbr -a gph 'git push'
@@ -108,21 +105,9 @@ abbr -a gca 'git commit --amend'
 abbr -a gcaan 'git commit --amend --all --no-edit'
 abbr -a gss 'git stash push --include-untracked --message'
 abbr -a gcl 'git clone --depth=1'
-abbr -a gcam 'git commit -am'
+abbr -a --set-cursor gcam 'git commit -am "%"'
 abbr -a gpum 'git pull upstream master'
 abbr -a gcls 'git clone --depth=1 --shallow-submodules --recursive'
-
-# abbr -a t  'todo'
-# abbr -a l  'todo list'
-# abbr -a ta 'task add'
-# abbr -a td 'task done'
-# abbr -a tl 'task ready'
-
-abbr -a y 'yadm status'
-abbr -a ya 'yadm add'
-abbr -a yd 'yadm diff'
-abbr -a yp 'yadm push'
-abbr -a yc 'yadm commit -m'
 
 # typo correction
 abbr -a sl ls
