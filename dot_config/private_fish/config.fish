@@ -196,7 +196,3 @@ end
 
 # For wezterm, see https://github.com/wez/wezterm/issues/2781
 set fish_vi_force_cursor 1
-
-# bun
-set --export BUN_INSTALL "$HOME/Library/Application Support/reflex/bun"
-set --export PATH $BUN_INSTALL/bin $PATH
